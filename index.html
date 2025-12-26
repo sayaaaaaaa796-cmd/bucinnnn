@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <title>💖 Selamat Tahun Baru 2026 Romantis! ✨</title>
+    <meta content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" name="viewport"/>
+    <meta content="Ucapan Tahun Baru 2026 Romantis Special 💌" name="description"/>
+    <meta content="Selamat Tahun Baru 2026 Romantis! 💝" property="og:title"/>
+    <meta content="Ada surprise romantis untukmu! 🥰" property="og:description"/>
+    <meta content="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" property="og:image"/>
+    <meta content="Tahun Baru 2026 Romantis" property="og:image:alt"/>
+    <meta content="https://tahunbaru2026.ardzofficial.com" property="og:url"/>
+    <meta content="website" property="og:type"/>
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&family=Montserrat:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ================== VARIABLES ================== */
+        :root {
+            --pink: #FF69B4;
+            --hot-pink: #FF1493;
+            --rose: #FFB6C1;
+            --gold: #FFD700;
+            --purple: #DA70D6;
+            --light-pink: #FFC0CB;
+            --dark-pink: #C71585;
+            --white: #FFFFFF;
+            --light: #FFF0F5;
+        }
+        
+        /* ================== RESET & BASE ================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            position: relative;
+            height: 100%;
+            overflow-x: hidden;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #FFB6C1 0%, #FF69B4 50%, #DA70D6 100%);
+            color: white;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* ================== HEART BACKGROUND ================== */
+        #hearts-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        
+        .floating-heart {
+            position: absolute;
+            font-size: 20px;
+            color: rgba(255, 255, 255, 0.3);
+            animation: floatHearts linear infinite;
+        }
+        
+        @keyframes floatHearts {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.7;
+            }
+            90% {
+                opacity: 0.3;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        /* ================== SPARKLE EFFECT ================== */
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: var(--white);
+            border-radius: 50%;
+            box-shadow: 0 0 6px 2px var(--pink);
+            animation: sparkleTwinkle 1.5s infinite;
+            pointer-events: none;
+        }
+        
+        @keyframes sparkleTwinkle {
+            0%, 100% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+        
+        /* ================== LOADING SCREEN ================== */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(45deg, var(--pink), var(--purple));
+            z-index: 1000;
+            flex-direction: column;
+        }
+        
+        .countdown-loader {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 2rem;
+            font-family: 'Great Vibes', cursive;
+            text-shadow: 0 0 20px var(--hot-pink);
+            animation: heartbeat 1.2s infinite;
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        .loading-message {
+            font-size: 1.2rem;
+            text-align: center;
+            color: var(--light);
+            margin-bottom: 2rem;
+        }
+        
+        .heart-loader {
+            width: 80px;
+            height: 80px;
+            position: relative;
+        }
+        
+        .heart-loader::before,
+        .heart-loader::after {
+            content: '❤️';
+            position: absolute;
+            font-size: 40px;
+            animation: pulseHeart 1.5s infinite;
+        }
+        
+        .heart-loader::after {
+            animation-delay: 0.5s;
+            opacity: 0.7;
+        }
+        
+        @keyframes pulseHeart {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.3); opacity: 1; }
+        }
+        
+        /* ================== SWIPER STYLES ================== */
+        .swiper {
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .swiper-pagination {
+            margin-bottom: 20vh;
+        }
+        
+        .swiper-pagination-bullet {
+            background-color: var(--white) !important;
+            opacity: 0.5;
+            width: 10px;
+            height: 10px;
+            margin: 0 6px !important;
+            border-radius: 50%;
+        }
+        
+        .swiper-pagination-bullet-active {
+            background-color: var(--hot-pink) !important;
+            opacity: 1 !important;
+            transform: scale(1.3);
+            box-shadow: 0 0 10px var(--hot-pink);
+        }
+        
+        /* ================== SLIDE 1: GREETING ================== */
+        .romantic-title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4rem;
+            background: linear-gradient(45deg, var(--white), var(--gold), var(--rose));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 30px rgba(255, 105, 180, 0.5);
+            animation: romanticGlow 3s infinite alternate;
+        }
+        
+        @keyframes romanticGlow {
+            0% { text-shadow: 0 0 20px rgba(255, 105, 180, 0.5); }
+            100% { text-shadow: 0 0 40px rgba(255, 20, 147, 0.8), 0 0 60px rgba(255, 182, 193, 0.6); }
+        }
+        
+        .year-number {
+            font-size: 6rem;
+            font-weight: 900;
+            background: linear-gradient(45deg, var(--pink), var(--hot-pink), var(--purple));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin: 1rem 0;
+            font-family: 'Dancing Script', cursive;
+            text-shadow: 0 0 50px rgba(255, 20, 147, 0.5);
+            animation: romanticPulse 2s infinite;
+        }
+        
+        @keyframes romanticPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .greeting-text {
+            font-size: 1.4rem;
+            color: var(--white);
+            max-width: 600px;
+            margin: 1rem auto;
+            line-height: 1.6;
+            padding: 0 20px;
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .love-text {
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-top: 2rem;
+            animation: loveSparkle 2s infinite;
+            font-family: 'Great Vibes', cursive;
+        }
+        
+        @keyframes loveSparkle {
+            0%, 100% { opacity: 1; text-shadow: 0 0 10px var(--gold); }
+            50% { opacity: 0.7; text-shadow: 0 0 20px var(--hot-pink); }
+        }
+        
+        /* ================== SLIDE 2: GAME ================== */
+        .game-container {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            padding: 30px;
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 15px 35px rgba(255, 105, 180, 0.3);
+            max-width: 500px;
+            width: 90%;
+            margin-top: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .game-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--pink), var(--hot-pink), var(--purple));
+            border-radius: 25px 25px 0 0;
+        }
+        
+        .game-title {
+            font-size: 2.2rem;
+            color: var(--white);
+            margin-bottom: 1.5rem;
+            font-family: 'Great Vibes', cursive;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        
+        .game-instruction {
+            color: var(--light);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            line-height: 1.5;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .warning-text {
+            color: var(--gold);
+            font-weight: 600;
+            margin-top: 10px;
+            font-size: 1.2rem;
+            display: block;
+            animation: warningBlink 2s infinite;
+        }
+        
+        @keyframes warningBlink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        /* ================== GAME BOARD ROMANTIS ================== */
+        .game-board {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin: 2rem auto;
+            max-width: 280px;
+        }
+        
+        .card {
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, rgba(255, 182, 193, 0.4), rgba(255, 105, 180, 0.4));
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform: scale(0) rotate(0deg);
+            animation: appearCard 0.9s forwards;
+        }
+        
+        .card::before {
+            content: '💝';
+            position: absolute;
+            font-size: 1.8rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .card:hover {
+            transform: scale(1.1) rotate(5deg);
+            border-color: var(--gold);
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+            background: linear-gradient(135deg, rgba(255, 182, 193, 0.6), rgba(255, 105, 180, 0.6));
+        }
+        
+        .card.flipped {
+            font-size: 2.2rem;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.5), rgba(255, 20, 147, 0.5));
+            color: white;
+            border-color: var(--gold);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+            transform: scale(1) rotateY(180deg);
+        }
+        
+        .card.flipped::before {
+            content: none;
+        }
+        
+        .card.bomb {
+            background: linear-gradient(135deg, rgba(255, 0, 0, 0.7), rgba(139, 0, 0, 0.7));
+            animation: bombHeartbeat 0.6s infinite alternate;
+            border-color: #FF0000;
+        }
+        
+        @keyframes bombHeartbeat {
+            0% { box-shadow: 0 0 15px rgba(255, 0, 0, 0.5); }
+            100% { box-shadow: 0 0 30px rgba(255, 0, 0, 0.9); }
+        }
+        
+        @keyframes appearCard {
+            to { transform: scale(1) rotate(0deg); }
+        }
+        
+        /* ================== RESULT SCREEN ROMANTIS ================== */
+        .result-container {
+            background: linear-gradient(135deg, rgba(255, 182, 193, 0.95), rgba(255, 105, 180, 0.95));
+            backdrop-filter: blur(20px);
+            border-radius: 25px;
+            padding: 30px;
+            border: 3px solid var(--gold);
+            box-shadow: 0 20px 50px rgba(255, 20, 147, 0.4);
+            max-width: 500px;
+            width: 90%;
+            margin-top: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .result-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="%23FFFFFF" opacity="0.1" d="M50,20 C60,10 80,15 80,30 C80,45 60,50 50,60 C40,50 20,45 20,30 C20,15 40,10 50,20 Z"/></svg>');
+            background-size: 50px;
+            z-index: -1;
+        }
+        
+        .result-title {
+            font-size: 2.5rem;
+            color: var(--white);
+            margin-bottom: 1.5rem;
+            font-family: 'Great Vibes', cursive;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+        
+        .result-message {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: var(--white);
+            margin-bottom: 2rem;
+            text-align: left;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .pap-requirement {
+            background: linear-gradient(45deg, var(--hot-pink), var(--purple));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 700;
+            font-size: 1.4rem;
+            margin: 1.5rem 0;
+            padding: 15px;
+            border-radius: 15px;
+            border: 2px solid var(--gold);
+            text-align: center;
+            animation: papPulse 1.5s infinite;
+        }
+        
+        @keyframes papPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 20px rgba(255, 20, 147, 0.5); }
+            50% { transform: scale(1.02); box-shadow: 0 0 30px rgba(255, 20, 147, 0.8); }
+        }
+        
+        .romantic-quote {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin: 1rem 0;
+            text-align: center;
+            font-style: italic;
+        }
+        
+        /* ================== BUTTONS ROMANTIS ================== */
+        #Tombol {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            list-style: none;
+            transition: all 0.75s ease;
+            transform: scale(0);
+            opacity: 0;
+        }
+        
+        #Tombol a {
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            margin: 10px;
+            transition: all 0.4s ease;
+            padding: 18px 35px;
+            outline: 0;
+            border: 2px solid var(--white);
+            border-radius: 50px;
+            background: linear-gradient(45deg, var(--pink), var(--hot-pink));
+            color: var(--white);
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(255, 20, 147, 0.4);
+            backdrop-filter: blur(5px);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        #Tombol a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+        
+        #Tombol a:hover::before {
+            left: 100%;
+        }
+        
+        #Tombol a:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(255, 20, 147, 0.6);
+            background: linear-gradient(45deg, var(--hot-pink), var(--purple));
+        }
+        
+        #Tombol a i {
+            margin-right: 12px;
+            font-size: 1.4rem;
+        }
+        
+        /* ================== STICKER/IMAGE ROMANTIS ================== */
+        .stiker {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 2rem auto;
+            transition: all 0.75s ease;
+        }
+        
+        .stiker img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 3px solid var(--gold);
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* ================== ANIMATIONS ================== */
+        .scale0 {
+            opacity: 0;
+            transform: scale(0);
+            transition: all 0.9s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        
+        .scale1 {
+            opacity: 1;
+            transform: scale(1);
+            transition: all 0.9s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        
+        .abs {
+            position: absolute !important;
+        }
+        
+        /* ================== CONFETTI HEARTS ================== */
+        .heart-confetti {
+            position: fixed;
+            font-size: 20px;
+            opacity: 0;
+            z-index: 999;
+            pointer-events: none;
+        }
+        
+        /* ================== KISS ANIMATION ================== */
+        .kiss-animation {
+            position: fixed;
+            font-size: 40px;
+            z-index: 1000;
+            pointer-events: none;
+            animation: kissFly 2s ease-out forwards;
+        }
+        
+        @keyframes kissFly {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) scale(0.5);
+                opacity: 0;
+            }
+        }
+        
+        /* ================== RESPONSIVE ================== */
+        @media (max-width: 768px) {
+            .romantic-title { font-size: 3rem; }
+            .year-number { font-size: 4.5rem; }
+            .greeting-text { font-size: 1.2rem; }
+            .game-title { font-size: 1.9rem; }
+            .card { width: 55px; height: 55px; }
+            .game-board { max-width: 240px; gap: 8px; }
+        }
+        
+        @media (max-width: 480px) {
+            .romantic-title { font-size: 2.5rem; }
+            .year-number { font-size: 3.5rem; }
+            .game-container, .result-container { padding: 20px; }
+            .card { width: 50px; height: 50px; }
+            #Tombol a { padding: 15px 25px; font-size: 1.1rem; }
+        }
+        
+        /* ================== SIGNATURE ================== */
+        .signature {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            z-index: 100;
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .signature span {
+            color: var(--gold);
+            font-weight: 600;
+        }
+        
+        /* ================== HIDDEN ELEMENTS ================== */
+        .sembunyi {
+            display: none !important;
+        }
+        
+        /* ================== SHAKE ANIMATION ================== */
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-8px); }
+            20%, 40%, 60%, 80% { transform: translateX(8px); }
+        }
+        
+        .shake {
+            animation: shake 0.6s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hearts Background -->
+    <div id="hearts-bg"></div>
+    
+    <!-- Loading Screen -->
+    <div class="overlay">
+        <div class="countdown-loader" id="countdown">💖</div>
+        <div class="loading-message">
+            <i class="fas fa-heart"></i> Membuka Keajaiban Cinta 2026 <i class="fas fa-heart"></i>
+        </div>
+        <div class="heart-loader"></div>
+    </div>
+    
+    <!-- Audio (Hidden) -->
+    <audio class="sembunyi" id="bg-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-moment-1249.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Swiper Container -->
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <!-- Slide 1: Greeting Romantis -->
+            <div class="swiper-slide">
+                <div class="stiker scale0" id="stiker1">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2108/2108537.png" alt="Cinta 2026">
+                </div>
+                <h1 class="romantic-title scale0" id="teks1">
+                    Untuk Yang Tersayang
+                </h1>
+                <div class="year-number scale0">
+                    2026
+                </div>
+                <p class="greeting-text scale0">
+                    Di tahun 2026 ini, semoga cinta kita semakin bermakna
+                    <br>Setiap detik bersama terasa seperti mimpi yang indah
+                </p>
+                <p class="love-text scale0">
+                    💝 Ada kejutan manis untukmu! 💝
+                </p>
+            </div>
+            
+            <!-- Slide 2: Game Romantis -->
+            <div class="swiper-slide">
+                <div class="game-container">
+                    <h1 class="game-title scale0" id="teks2">
+                        Game Cinta 2026 💌
+                    </h1>
+                    <p class="game-instruction scale0">
+                        <b>💖 Klik hati-hati ini 💖</b> untuk mengetahui pesan cinta tersembunyi!
+                        <br><span class="warning-text">💣 Hati-hati kena 2 bom! Harus kirim pap imut! 😘</span>
+                    </p>
+                    
+                    <div class="game-board">
+                        <!-- Kartu-kartu emoji romantis -->
+                        <div class="card" data-emoji="💖"></div>
+                        <div class="card" data-emoji="💕"></div>
+                        <div class="card" data-emoji="💣"></div>
+                        <div class="card" data-emoji="💘"></div>
+                        <div class="card" data-emoji="💝"></div>
+                        <div class="card" data-emoji="😘"></div>
+                        <div class="card" data-emoji="💌"></div>
+                        <div class="card" data-emoji="🎀"></div>
+                        <div class="card" data-emoji="🌹"></div>
+                        <div class="card" data-emoji="💣"></div>
+                        <div class="card" data-emoji="💞"></div>
+                        <div class="card" data-emoji="💓"></div>
+                        <div class="card" data-emoji="💗"></div>
+                        <div class="card" data-emoji="🥰"></div>
+                        <div class="card" data-emoji="😍"></div>
+                        <div class="card" data-emoji="🩷"></div>
+                    </div>
+                </div>
+                
+                <!-- Sticker romantis -->
+                <div class="abs scale0 stiker" id="stiker3" style="margin-top: 150px">
+                    <img id="stikerAkhir1" src="https://cdn-icons-png.flaticon.com/512/2108/2108537.png" alt="Cinta">
+                    <img class="sembunyi" id="stikerAkhir2" src="https://cdn-icons-png.flaticon.com/512/5908/5908822.png" alt="Romantis">
+                </div>
+                
+                <!-- Result Message Romantis -->
+                <div class="result-container scale0 abs" id="scroll-container">
+                    <h1 class="result-title" id="teks3"></h1>
+                    <div class="result-message" id="resultMessage">
+                        <!-- Pesan hasil akan diisi oleh JavaScript -->
+                    </div>
+                    <div class="romantic-quote">
+                        "Cinta sejati tidak pernah berakhir di tanggal, tapi berlanjut di setiap detak jantung" 💗
+                    </div>
+                </div>
+                
+                <!-- WhatsApp Button -->
+                <div id="Tombol">
+                    <a id="By" onclick="fungsiWA()">
+                        <i class="fab fa-whatsapp"></i> 💌 Kirim Pesan Cinta
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-pagination"></div>
+    </div>
+    
+    <!-- Signature -->
+    <div class="signature">
+        Dengan cinta, <span>ArdzOfficial</span> 💝
+    </div>
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/typeit@8.7.0/dist/index.umd.js"></script>
+    
+    <script>
+        // ================== GLOBAL VARIABLES ==================
+        let teksSekarang = 1;
+        let swiper;
+        let bombCount = 0;
+        let lockBoard = false;
+        let audio;
+        let openedCards = 0;
+        const totalCards = 16;
+        
+        // ================== INITIALIZATION ==================
+        document.addEventListener('DOMContentLoaded', function() {
+            // Setup romantic background
+            createHeartsBackground();
+            createSparkles();
+            
+            // Initialize audio
+            audio = document.getElementById('bg-music');
+            
+            // Setup romantic loading
+            startRomanticLoading();
+            
+            // Initialize Swiper
+            swiper = new Swiper(".mySwiper", {
+                pagination: {
+                    el: ".swiper-pagination",
+                    dynamicBullets: false,
+                },
+                allowSlidePrev: true,
+                allowTouchMove: false,
+                on: {
+                    slideChange: function() {
+                        teksSekarang++;
+                        const teksScale = document.querySelector('#teks' + teksSekarang);
+                        const stikerScale = document.querySelector('#stiker' + teksSekarang);
+                        
+                        setTimeout(function() {
+                            if (teksSekarang < 2) {
+                                teksScale.classList.add("scale1");
+                                if (stikerScale) stikerScale.classList.add("scale1");
+                            } else {
+                                teksScale.classList.add("scale1");
+                                setTimeout(startGame, 100);
+                                swiper.allowSlidePrev = false;
+                                swiper.allowSlideNext = false;
+                            }
+                        }, 50);
+                    }
+                }
+            });
+            
+            // Setup SweetAlert dengan tema romantis
+            window.swals = Swal.mixin({
+                allowOutsideClick: false,
+                confirmButtonText: '<b>💖 Kirim Pap</b>',
+                background: 'linear-gradient(135deg, #FF69B4, #DA70D6)',
+                color: 'white',
+                customClass: {
+                    confirmButton: 'romantic-confirm-btn',
+                    popup: 'romantic-popup'
+                }
+            });
+        });
+        
+        // ================== ROMANTIC BACKGROUND EFFECTS ==================
+        function createHeartsBackground() {
+            const heartsContainer = document.getElementById('hearts-bg');
+            const heartEmojis = ['💖', '💗', '💓', '💕', '💞', '💝', '💘', '🥰', '😍', '❤️'];
+            
+            // Create floating hearts
+            for (let i = 0; i < 40; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.className = 'floating-heart';
+                    heart.innerHTML = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+                    heart.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                    heart.style.animationDelay = Math.random() * 5 + 's';
+                    heart.style.opacity = Math.random() * 0.4 + 0.1;
+                    
+                    heartsContainer.appendChild(heart);
+                    
+                    // Remove after animation
+                    setTimeout(() => {
+                        if (heart.parentNode) {
+                            heart.remove();
+                        }
+                    }, 15000);
+                }, i * 300);
+            }
+            
+            // Keep creating hearts
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'floating-heart';
+                heart.innerHTML = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+                heart.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                heart.style.opacity = Math.random() * 0.4 + 0.1;
+                
+                heartsContainer.appendChild(heart);
+                
+                setTimeout(() => {
+                    if (heart.parentNode) {
+                        heart.remove();
+                    }
+                }, 15000);
+            }, 2000);
+        }
+        
+        function createSparkles() {
+            setInterval(() => {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle';
+                sparkle.style.left = Math.random() * 100 + 'vw';
+                sparkle.style.top = Math.random() * 100 + 'vh';
+                
+                document.body.appendChild(sparkle);
+                
+                setTimeout(() => {
+                    sparkle.remove();
+                }, 1500);
+            }, 200);
+        }
+        
+        // ================== ROMANTIC LOADING ==================
+        function startRomanticLoading() {
+            const emojis = ['💖', '💗', '💓', '💕', '💞'];
+            let emojiIndex = 0;
+            const countdownElement = document.getElementById('countdown');
+            
+            const emojiInterval = setInterval(() => {
+                countdownElement.textContent = emojis[emojiIndex];
+                emojiIndex = (emojiIndex + 1) % emojis.length;
+            }, 500);
+            
+            setTimeout(() => {
+                clearInterval(emojiInterval);
+                document.querySelector('.overlay').style.display = 'none';
+                
+                // Start romantic music
+                audio.play().catch(e => console.log("Audio autoplay prevented"));
+                
+                // Show first slide elements
+                setTimeout(() => {
+                    document.querySelectorAll('.scale0').forEach(el => {
+                        if (el.closest('.swiper-slide.active')) {
+                            el.classList.add("scale1");
+                        }
+                    });
+                }, 500);
+                
+                // Auto slide after 4 seconds
+                setTimeout(() => {
+                    swiper.slideNext();
+                    setTimeout(() => swiper.slideNext(), 3000);
+                }, 4000);
+                
+            }, 4000);
+        }
+        
+        // ================== GAME LOGIC ROMANTIS ==================
+        function startGame() {
+            const cards = document.querySelectorAll(".card");
+            cards.forEach(card => {
+                card.style.animation = "appearCard .9s forwards";
+                setupRomanticCard(card);
+            });
+            
+            // Shuffle cards dengan efek romantis
+            shuffleRomanticCards();
+            
+            // Add kiss animations
+            createKissAnimations();
+        }
+        
+        function setupRomanticCard(card) {
+            card.addEventListener('click', function() {
+                if (lockBoard || this.classList.contains('flipped')) return;
+                
+                // Add romantic click sound effect
+                const clickSound = new Audio('data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEAQB8AAEAfAAABAAgAZGF0YQ');
+                
+                // Reveal card dengan efek romantis
+                this.classList.add('flipped');
+                this.textContent = this.dataset.emoji;
+                openedCards++;
+                
+                // Romantic effect untuk kartu cinta
+                if (!this.dataset.emoji.includes('💣')) {
+                    createHeartEffect(this);
+                }
+                
+                // Check if it's a bomb
+                if (this.dataset.emoji === "💣") {
+                    bombCount++;
+                    this.classList.add('bomb');
+                    this.classList.add('shake');
+                    
+                    // Add romantic bomb effect
+                    const boomEffect = document.createElement('div');
+                    boomEffect.style.cssText = `
+                        position: absolute;
+                        inset: 0;
+                        display: flex;
+                        color: white;
+                        align-items: center;
+                        justify-content: center;
+                        font-size: 24px;
+                        pointer-events: none;
+                        animation: bombHeartbeat 0.7s ease-out forwards;
+                        z-index: 10;
+                        text-shadow: 0 0 10px red;
+                    `;
+                    boomEffect.textContent = '💔 BOOM! 💔';
+                    this.appendChild(boomEffect);
+                    
+                    // Remove effect after animation
+                    setTimeout(() => {
+                        boomEffect.remove();
+                    }, 700);
+                    
+                    if (bombCount >= 2) {
+                        lockBoard = true;
+                        setTimeout(() => {
+                            endRomanticGame();
+                        }, 1200);
+                    }
+                }
+                
+                // Check if all non-bomb cards are opened
+                const nonBombCards = document.querySelectorAll('.card:not([data-emoji="💣"])');
+                const openedNonBombCards = document.querySelectorAll('.card.flipped:not([data-emoji="💣"])');
+                
+                if (openedNonBombCards.length === nonBombCards.length && bombCount < 2) {
+                    lockBoard = true;
+                    setTimeout(() => {
+                        endRomanticGame();
+                    }, 800);
+                }
+            });
+        }
+        
+        function createHeartEffect(element) {
+            const heart = document.createElement('div');
+            heart.innerHTML = '💖';
+            heart.style.cssText = `
+                position: absolute;
+                font-size: 20px;
+                animation: kissFly 1.5s ease-out forwards;
+                pointer-events: none;
+                z-index: 100;
+            `;
+            
+            const rect = element.getBoundingClientRect();
+            heart.style.left = rect.left + rect.width/2 + 'px';
+            heart.style.top = rect.top + rect.height/2 + 'px';
+            
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 1500);
+        }
+        
+        function createKissAnimations() {
+            for (let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    const kiss = document.createElement('div');
+                    kiss.className = 'kiss-animation';
+                    kiss.innerHTML = '😘';
+                    kiss.style.left = Math.random() * 80 + 10 + 'vw';
+                    kiss.style.top = '100vh';
+                    
+                    document.body.appendChild(kiss);
+                    
+                    setTimeout(() => {
+                        kiss.remove();
+                    }, 2000);
+                }, i * 400);
+            }
+        }
+        
+        function shuffleRomanticCards() {
+            const cards = document.querySelectorAll('.card');
+            const cardsArray = Array.from(cards);
+            
+            // Fisher-Yates shuffle dengan delay efek
+            for (let i = cardsArray.length - 1; i > 0; i--) {
+                setTimeout(() => {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    const temp = cardsArray[i].dataset.emoji;
+                    cardsArray[i].dataset.emoji = cardsArray[j].dataset.emoji;
+                    cardsArray[j].dataset.emoji = temp;
+                    
+                    // Update dengan efek
+                    cardsArray[i].style.transform = 'scale(1.1)';
+                    cardsArray[j].style.transform = 'scale(1.1)';
+                    
+                    setTimeout(() => {
+                        cardsArray[i].style.transform = 'scale(1)';
+                        cardsArray[j].style.transform = 'scale(1)';
+                    }, 200);
+                    
+                }, (cardsArray.length - 1 - i) * 50);
+            }
+            
+            // Update grid order setelah shuffle
+            setTimeout(() => {
+                cardsArray.forEach((card, index) => {
+                    card.style.order = index;
+                });
+            }, cardsArray.length * 50);
+        }
+        
+        // ================== END GAME ROMANTIS ==================
+        function endRomanticGame() {
+            // Hide game board dengan efek
+            document.querySelector(".game-container").style.cssText = "transform:scale(0) rotate(180deg);opacity:0 !important;transition:all .8s cubic-bezier(0.68, -0.55, 0.265, 1.55)";
+            
+            // Hide pagination
+            document.querySelectorAll('.swiper-pagination').forEach(el => {
+                el.style.display = 'none';
+            });
+            
+            // Massive heart confetti
+            createHeartConfetti();
+            
+            setTimeout(() => {
+                document.querySelector(".game-container").style.display = "none";
+                
+                // Show result container
+                const scrollContainer = document.getElementById("scroll-container");
+                const stikerScale = document.querySelector('#stiker3');
+                
+                scrollContainer.classList.remove("abs");
+                scrollContainer.classList.remove("scale0");
+                scrollContainer.classList.add("scale1");
+                
+                stikerScale.classList.remove("abs");
+                stikerScale.classList.remove("scale0");
+                stikerScale.classList.add("scale1");
+                
+                // Change sticker image ke yang lebih romantis
+                setTimeout(() => {
+                    document.getElementById('stikerAkhir1').src = "https://cdn-icons-png.flaticon.com/512/5908/5908822.png";
+                }, 300);
+                
+                // Show romantic result message
+                setTimeout(showRomanticResult, 800);
+                
+                // Show WhatsApp button dengan delay
+                setTimeout(() => {
+                    document.getElementById('Tombol').style.cssText = "transform:scale(1);opacity:1";
+                }, 2500);
+                
+            }, 800);
+        }
+        
+        function showRomanticResult() {
+            const teks3 = document.getElementById('teks3');
+            const resultMessage = document.getElementById('resultMessage');
+            
+            // Different romantic messages based on bomb count
+            let title, message, papMessage;
+            
+            if (bombCount >= 2) {
+                title = "💔 Wah kena 2 Bom! 💔";
+                message = `
+                    <b style="color: #FF1493; font-size: 1.3em;">Kamu kena 2 bom romantis! 💣💣</b><br><br>
+                    💖 Tapi jangan sedih, ini justru pertanda baik!<br><br>
+                    <b>Menurut ramalan cinta 2026:</b><br><br>
+                    • Kamu akan bertemu soulmate di awal tahun 👫<br>
+                    • Akan ada kejutan manis yang tak terduga 🎁<br>
+                    • Hubungan akan semakin dalam dan berarti 💞<br>
+                    • Banyak momen romantis menanti 🌹<br><br>
+                    <i>"Cinta sejati tidak takut dengan ledakan, justru semakin kuat karenanya"</i>
+                `;
+                
+                papMessage = `
+                    <div class="pap-requirement">
+                        💌 <b>KONSEKUENSI ROMANTIS:</b> 💌<br><br>
+                        Karena kena 2 bom, kamu <b>WAJIB</b> kirim:<br>
+                        📸 <b>Pap Imut</b> ke aku! 😘<br><br>
+                        Syarat pap imut:<br>
+                        1. Wajib pake senyuman manis 😊<br>
+                        2. Background romantis ✨<br>
+                        3. Ekspresi cute 🥰<br>
+                        4. Minimal 2 foto yang berbeda 💖<br><br>
+                        <small><i>Jangan lupa ya sayang! 💝</i></small>
+                    </div>
+                `;
+            } else {
+                title = "🎉 Selamat! Kamu Aman! 🎉";
+                message = `
+                    <b style="color: #FFD700; font-size: 1.3em;">Kamu berhasil menghindari bom! 🏆💖</b><br><br>
+                    Ini pertanda sangat baik untuk tahun 2026!<br><br>
+                    <b>Ramalan cinta terbaik untukmu:</b><br><br>
+                    • Tahun 2026 akan jadi tahun paling romantis dalam hidupmu 💘<br>
+                    • Akan ada proposal atau komitmen serius 💍<br>
+                    • Relationship goals akan tercapai semua ✨<br>
+                    • Banyak date night yang unforgettable 🌙<br>
+                    • Chemistry dengan pasangan semakin kuat 🔥<br><br>
+                    <i>"2026 adalah tahun di mana cinta akan mekar dengan indah"</i>
+                `;
+                
+                papMessage = `
+                    <div class="pap-requirement" style="background: linear-gradient(45deg, #FFD700, #FF69B4);">
+                        💖 <b>REWARD ROMANTIS:</b> 💖<br><br>
+                        Karena kamu berhasil, kamu <b>BERHAK</b> dapat:<br>
+                        🎁 <b>Pap Imut</b> dari aku! 😍<br><br>
+                        Tunggu ya, pap imutku akan segera dikirim!<br>
+                        Siap-siap terkesima! 💫<br><br>
+                        <small><i>Aku tunggu respon manismu! 💌</i></small>
+                    </div>
+                `;
+            }
+            
+            teks3.innerHTML = title;
+            resultMessage.innerHTML = message + papMessage;
+            
+            // Add more romantic effects
+            createRomanticEffects();
+        }
+        
+        function createHeartConfetti() {
+            const heartEmojis = ['💖', '💗', '💓', '💕', '💞', '💝', '💘', '🥰', '😍', '❤️', '😘', '💌', '🎀'];
+            
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.className = 'heart-confetti';
+                    heart.innerHTML = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+                    heart.style.cssText = `
+                        position: fixed;
+                        font-size: ${Math.random() * 20 + 15}px;
+                        top: -50px;
+                        left: ${Math.random() * 100}vw;
+                        opacity: 1;
+                        transform: rotate(${Math.random() * 360}deg);
+                        animation: fallHeart ${Math.random() * 3 + 2}s ease-in forwards;
+                    `;
+                    
+                    document.body.appendChild(heart);
+                    
+                    // Remove after animation
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 5000);
+                }, i * 30);
+            }
+            
+            // Add CSS for heart confetti
+            if (!document.querySelector('#heart-confetti-style')) {
+                const style = document.createElement('style');
+                style.id = 'heart-confetti-style';
+                style.textContent = `
+                    @keyframes fallHeart {
+                        0% {
+                            transform: translateY(0) rotate(0deg);
+                            opacity: 1;
+                        }
+                        100% {
+                            transform: translateY(100vh) rotate(720deg);
+                            opacity: 0;
+                        }
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+        }
+        
+        function createRomanticEffects() {
+            // Create floating kisses
+            for (let i = 0; i < 10; i++) {
+                setTimeout(() => {
+                    const kiss = document.createElement('div');
+                    kiss.className = 'kiss-animation';
+                    kiss.innerHTML = '😘';
+                    kiss.style.left = Math.random() * 80 + 10 + 'vw';
+                    kiss.style.top = '100vh';
+                    
+                    document.body.appendChild(kiss);
+                    
+                    setTimeout(() => {
+                        kiss.remove();
+                    }, 2000);
+                }, i * 300);
+            }
+            
+            // Create sparkle burst
+            for (let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const sparkle = document.createElement('div');
+                    sparkle.className = 'sparkle';
+                    sparkle.style.left = Math.random() * 100 + 'vw';
+                    sparkle.style.top = Math.random() * 100 + 'vh';
+                    
+                    document.body.appendChild(sparkle);
+                    
+                    setTimeout(() => {
+                        sparkle.remove();
+                    }, 1500);
+                }, i * 50);
+            }
+        }
+        
+        // ================== WHATSAPP FUNCTION ROMANTIS ==================
+        async function fungsiWA() {
+            let message, title;
+            
+            if (bombCount >= 2) {
+                title = "💖 Kirim Pap Imut Yuk! 💖";
+                message = `
+Hai sayang! 😘
+
+Aku baru saja main game Tahun Baru 2026 dan...
+💣💣 KENA 2 BOM! 💣💣
+
+Jadi... aku harus kirim pap imut nih! 📸
+Siap-siap ya, pap imutku coming soon! 😍
+
+Tapi... boleh minta pap imut dari kamu juga? 🥺
+Please please please... 💝
+
+*Syarat pap imut:*
+1. Wajib senyum manis 😊
+2. Background romantis ✨
+3. Ekspresi cute 🥰
+4. Minimal 2 foto 💖
+
+Tunggu pap imutku ya! 
+Jangan lupa balas dengan pap imutmu juga! 😘
+
+💌 Dengan cinta,
+ArdzOfficial 💝
+
+${window.location.href}
+                `;
+            } else {
+                title = "🎉 Selamat Tahun Baru 2026! 🎉";
+                message = `
+Hai! 💖
+
+Aku baru saja main game Tahun Baru 2026 dan...
+🎊 BERHASIL HINDARI BOM! 🎊
+
+Yey! Aku dapat ramalan cinta terbaik untuk 2026! ✨
+Tahun ini akan jadi tahun paling romantis! 💘
+
+Mau tau ramalannya? Mainin game ini ya!
+${window.location.href}
+
+Aku tunggu cerita romansimu di 2026 nanti! 😍
+
+💝 Selamat Tahun Baru 2026! 💝
+Semoga cinta selalu menyertai kita!
+
+💌 Dengan cinta,
+ArdzOfficial ✨
+                `;
+            }
+            
+            await swals.fire({
+                title: title,
+                html: bombCount >= 2 ? 
+                    "💖 <b>Waktunya kirim pap imut!</b> 💖<br><br>Klik OK untuk buka WhatsApp dan kirim pap imutmu ya! 😘" :
+                    "🎉 <b>Bagikan kebahagiaan!</b> 🎉<br><br>Kirim ucapan ini ke orang spesialmu! 💝",
+                icon: bombCount >= 2 ? "warning" : "success",
+                background: 'linear-gradient(135deg, #FF69B4, #DA70D6)',
+                color: 'white',
+                confirmButtonText: bombCount >= 2 ? '<b>💌 Kirim Pap</b>' : '<b>💝 Share Love</b>'
+            });
+            
+            const phoneNumber = "6281234567890"; // Ganti dengan nomormu
+            const encodedMessage = encodeURIComponent(message);
+            const waLink = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            window.open(waLink, "_blank");
+        }
+        
+        // ================== AUTO SCROLL ==================
+        const scrollContainer = document.getElementById("scroll-container");
+        function autoScroll() {
+            if (scrollContainer) {
+                scrollContainer.scrollTop += 1;
+                if (scrollContainer.scrollTop >= scrollContainer.scrollHeight - scrollContainer.clientHeight) {
+                    scrollContainer.scrollTop = 0;
+                }
+            }
+        }
+        
+        // Start auto scroll when result is shown
+        let scrollInterval;
+        function startAutoScroll() {
+            scrollInterval = setInterval(autoScroll, 50);
+        }
+        
+        // Start auto scroll when game ends
+        setTimeout(() => {
+            if (document.querySelector('.result-container.scale1')) {
+                startAutoScroll();
+            }
+        }, 3000);
+    </script>
+</body>
+</html>
